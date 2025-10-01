@@ -34,14 +34,11 @@ jobs:
           components: |-
             platform-tools
 
-      - name: Generate Gradle Wrapper
-        run: gradle wrapper --gradle-version 8.2.1
-
-      - name: Grant execute permission for gradlew
-        run: chmod +x gradlew
-
       - name: Assemble debug APK
-        run: ./gradlew assembleDebug
+        uses: gradle/gradle-build-action@v2
+        with:
+          gradle-version: 8.2.1
+          arguments: assembleDebug
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4

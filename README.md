@@ -6,9 +6,9 @@
 Nếu bạn không thể cài Android Studio, hãy dùng GitHub Actions để build APK sẵn:
 
 1. Fork hoặc tải kho mã này về tài khoản GitHub của bạn.
-2. Mở tab **Actions** trên GitHub, bấm **I understand my workflows, go ahead and enable them** nếu được hỏi.
-3. Chọn workflow **Build Android APK** → bấm **Run workflow** → **Run**.
-4. Đợi workflow hoàn tất (~6–8 phút). Ở cuối trang run sẽ có mục **Artifacts** chứa file `tft-guide-assistant-debug-apk`.
+2. Mở tab **Actions** trên GitHub, bấm **I understand my workflows, go ahead and enable them** nếu được hỏi. Nếu bạn không thấy tab này, truy cập thẳng đường dẫn `https://github.com/<tài-khoản-của-bạn>/TFT-Overlay/actions/workflows/build-apk.yml` (đổi phần trong dấu `< >` cho phù hợp) rồi bấm **Enable workflow**.
+3. Trong trang workflow **Build Android APK**, bấm **Run workflow** → **Run**.
+4. Đợi workflow hoàn tất (~6–8 phút). Ở cuối trang run sẽ có mục **Artifacts** chứa gói `tft-guide-assistant-debug-apk`.
 5. Tải artifact, giải nén (nếu trình duyệt tự đóng gói) để lấy file `app-debug.apk` và tự cài lên thiết bị (nhớ bật “Cài ứng dụng không rõ nguồn gốc”).
 
 APK debug này được ký bằng khóa debug mặc định của Android Studio, chỉ dùng cho mục đích thử nghiệm cá nhân.
