@@ -1,0 +1,14 @@
+{
+  "comp": "Bruiser-Standard",
+  "core": ["Sejuani", "Darius", "Shen", "Taric"],
+  "flex": ["Aatrox", "Lissandra", "Kindred"],
+  "items": {
+    "Sejuani": ["Bramble Vest", "Dragon's Claw", "Warmog's Armor"],
+    "Darius": ["Giant Slayer", "Infinity Edge", "Last Whisper"]
+  },
+  "augment_tiers": {
+    "AFK": "A",
+    "Consistency": "A-",
+    "Ancient Archives": "B"
+  }
+}
