@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/inputRound"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Round (e.g., 2-1)" />
+
+        <EditText
+            android:id="@+id/inputGold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="Gold" />
+
+        <EditText
+            android:id="@+id/inputLevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="Level" />
+
+        <EditText
+            android:id="@+id/inputHp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="HP" />
+
+        <EditText
+            android:id="@+id/inputStreak"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberSigned"
+            android:hint="Win/Loss streak" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Shop Units (5)" />
+
+        <EditText
+            android:id="@+id/inputShop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Comma separated" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Augment Choices (3)" />
+
+        <EditText
+            android:id="@+id/inputAugments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Comma separated" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Items Owned" />
+
+        <EditText
+            android:id="@+id/inputItems"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Comma separated" />
+
+        <Button
+            android:id="@+id/buttonGenerate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Generate" />
+
+        <TextView
+            android:id="@+id/textManualSuggestions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="" />
+
+        <Button
+            android:id="@+id/buttonCopyManual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/copy" />
+    </LinearLayout>
+</ScrollView>

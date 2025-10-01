@@ -1,0 +1,14 @@
+{
+  "comp": "Rangers-Freljord",
+  "core": ["Ashe", "Sejuani", "Lissandra", "Kindred"],
+  "flex": ["Shen", "Aatrox", "Taric"],
+  "items": {
+    "Ashe": ["Giant Slayer", "Infinity Edge", "Last Whisper"],
+    "Sejuani": ["Bramble Vest", "Dragon's Claw", "Warmog's Armor"]
+  },
+  "augment_tiers": {
+    "Scoped Weapons": "S",
+    "AFK": "A",
+    "Pandora's Items": "A-"
+  }
+}

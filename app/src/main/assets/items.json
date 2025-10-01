@@ -1,0 +1,8 @@
+[
+  {"name": "Giant Slayer", "components": ["B.F. Sword", "Recurve Bow"]},
+  {"name": "Infinity Edge", "components": ["B.F. Sword", "B.F. Sword"]},
+  {"name": "Last Whisper", "components": ["Recurve Bow", "Recurve Bow"]},
+  {"name": "Bramble Vest", "components": ["Chain Vest", "Chain Vest"]},
+  {"name": "Dragon's Claw", "components": ["Negatron Cloak", "Negatron Cloak"]},
+  {"name": "Warmog's Armor", "components": ["Giant's Belt", "Giant's Belt"]}
+]

@@ -1,0 +1,14 @@
+{
+  "comp": "Mage-Scalers",
+  "core": ["Ahri", "Lux", "Lissandra", "Taric"],
+  "flex": ["Kindred", "Shen", "Ashe"],
+  "items": {
+    "Ahri": ["Jeweled Gauntlet", "Hextech Gunblade", "Spear of Shojin"],
+    "Taric": ["Warmog's Armor", "Bramble Vest", "Dragon's Claw"]
+  },
+  "augment_tiers": {
+    "Ancient Archives": "A",
+    "Pandora's Items": "A",
+    "Scoped Weapons": "B"
+  }
+}

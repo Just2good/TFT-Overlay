@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/textDisclaimer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/disclaimer_message"
+        android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/buttonOverlayPermission"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/permission_overlay"
+        app:layout_constraintTop_toBottomOf="@id/textDisclaimer"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <Spinner
+        android:id="@+id/spinnerComp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/buttonOverlayPermission"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/buttonScreenCapture"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/permission_capture"
+        app:layout_constraintTop_toBottomOf="@id/spinnerComp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp" />
+
+    <Switch
+        android:id="@+id/switchMode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/mode_screen"
+        app:layout_constraintTop_toBottomOf="@id/buttonScreenCapture"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/buttonManualMode"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/mode_manual"
+        app:layout_constraintTop_toBottomOf="@id/switchMode"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/buttonOverlay"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/start_overlay"
+        app:layout_constraintTop_toBottomOf="@id/buttonManualMode"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
