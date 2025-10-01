@@ -1,0 +1,12 @@
+[
+  {"name": "Ashe", "aliases": ["Freljord Ashe"]},
+  {"name": "Sejuani", "aliases": ["Sej"]},
+  {"name": "Lissandra", "aliases": ["Liss"]},
+  {"name": "Kindred", "aliases": ["Lamb"]},
+  {"name": "Shen", "aliases": []},
+  {"name": "Aatrox", "aliases": []},
+  {"name": "Taric", "aliases": []},
+  {"name": "Darius", "aliases": []},
+  {"name": "Lux", "aliases": []},
+  {"name": "Ahri", "aliases": []}
+]
